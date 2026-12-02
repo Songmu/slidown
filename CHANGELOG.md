@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.0.14](https://github.com/Songmu/slidown/compare/v0.0.13...v0.0.14) - 2026-12-02
+
+### Other Changes
+- chore(deps): bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/Songmu/slidown/pull/144
+- chore(deps): bump the dependencies group across 1 directory with 3 updates by @dependabot[bot] in https://github.com/Songmu/slidown/pull/145
+- chore(deps): bump actions/setup-go from 7.0.0 to 7.1.0 in the dependencies group by @dependabot[bot] in https://github.com/Songmu/slidown/pull/147
+
 ## [v0.0.13](https://github.com/Songmu/slidown/compare/v0.0.12...v0.0.13) - 2026-10-29
 
 ### Other Changes
