@@ -35,7 +35,7 @@ jobs:
 
       - id: run-tagpr
         name: Run tagpr
-        uses: Songmu/tagpr@v1.22.0
+        uses: Songmu/tagpr@v1.22.1
 
   dispatch-release:
     needs: tagpr
